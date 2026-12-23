@@ -62,6 +62,12 @@ if len(word_list)>0:
             else:
                 print("Please enter a 5 letter word.")
             continue
+        if not guess.isalpha():
+            if language_choice == "1":
+                print("Lütfen sadece harf kullanınız.")
+            else:
+                print("Please use letters only.")
+            continue
         attempts=attempts+1
         result=check_guess(secret_word,guess)
         display_result(guess, result)
